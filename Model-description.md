@@ -3,17 +3,17 @@
 
 ## Growth
 
-$P_{DIA} = P_{max} * min(L_{lim}, N_{lim}, P_{lim}, Si_{lim}) * DIA$
-
-$P_{FLA} = P_{FLA}^{max} * min(L_{lim}, N_{lim}, P_{lim}) * FLA$
+$G_{DIA} = G_{max} * min(L_{lim}, N_{lim}, P_{lim}, Si_{lim}) * DIA$
 
 The maximum growth rate was made temperature dependent using an exponential function:
 
-$P_{max} = A_{1} * exp(A_{2} * T)$
+$G_{max} = A_{1} * exp(A_{2} * T)$
 
 The substrate limitation terms were calculated using
 
-$S_{lim} = \frac{S}{S + \left(\frac{P_{max_{o}}}{\alpha_{S}}\right)}$
+$S_{lim} = \frac{S}{S + \left(\frac{G_{T_{ref}}}{\alpha_{S}}\right)}$
+
+Where $G_{T_{ref}}$ is the maximum growth rate at the reference temperature $T_{ref}$, and $\alpha_{S}$ is the affinity for substrate $S$.
 
 
 
