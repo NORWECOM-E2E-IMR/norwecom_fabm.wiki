@@ -3,7 +3,9 @@
 
 ## Growth
 
-$P = P_{max} * min(L_{lim}, N_{lim}, P_{lim}, Si_{lim}) * DIA$
+$P_{DIA} = P_{max} * min(L_{lim}, N_{lim}, P_{lim}, Si_{lim}) * DIA$
+
+$P_{FLA} = P_{FLA}^{max} * min(L_{lim}, N_{lim}, P_{lim}) * FLA$
 
 The maximum growth rate was made temperature dependent using an exponential function:
 
